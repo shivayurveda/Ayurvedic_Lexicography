@@ -1,0 +1,113 @@
+{
+  "source_record": {
+    "id": "1aycQeEwxBrfy7tO0oLi",
+    "actions": [
+      "Reduces Vata dosha",
+      "Treats skin diseases and abscesses",
+      "Eliminates intestinal worms",
+      "Purifies blood",
+      "Anti-inflammatory",
+      "Antimicrobial"
+    ],
+    "category": "PLANT",
+    "en_botanical_name": "Crataeva nurvala",
+    "en_head_word": "Three-leaved Caper",
+    "en_lexicons": {
+      "MqTIl0wiAO46n0mT5UdW": "Dhanwantari Nighantu"
+    },
+    "en_synonyms": [
+      "Three-leaved Caper",
+      "Varuna Tree",
+      "Temple Plant",
+      "Sacred Garlic Pear"
+    ],
+    "en_varga_name": "Amradivarga",
+    "guna": [
+      "लघु",
+      "रूक्ष",
+      "तीक्ष्ण"
+    ],
+    "img_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Crataeva_nurvala-1-JNTBGRI-palode-kerala-India.jpg",
+    "img_url_source": "wikimedia_commons",
+    "img_url_updated_at": "2025-08-28T10:27:57.158289",
+    "is_preparation": false,
+    "karma": [
+      "वातघ्न",
+      "तिक्त",
+      "विद्रधिजन्तुजित्",
+      "कटु",
+      "उष्ण",
+      "रक्तदोषहर"
+    ],
+    "metabolic_property": "Enhances digestion and metabolism, reduces inflammation, purifies blood",
+    "physical_property": [
+      "Light to digest",
+      "Dry in nature",
+      "Sharp and penetrating",
+      "Aromatic"
+    ],
+    "potency": "Hot potency with bitter and pungent taste",
+    "rasa": [
+      "तिक्त",
+      "कटु"
+    ],
+    "sa_head_word": "वरुणः",
+    "sa_lexicons": {
+      "MqTIl0wiAO46n0mT5UdW": "धन्वन्तरिनिघण्टु"
+    },
+    "sa_synonyms": [
+      "श्वेतपुष्प",
+      "तिक्तशाक",
+      "कुमारक",
+      "श्वेतद्रुम",
+      "गन्धवृक्ष",
+      "तमाल",
+      "मारुतापह"
+    ],
+    "sa_varga_name": "आम्रादिवर्ग",
+    "textual_ref": "वरुणः श्वेतपुष्पश्च तिक्तशाकः कुमारकः |\nश्वेतद्रुमो गन्धवृक्षस्तमालो मारुतापहः ||१२०||\nवरुणः शीतवातघ्नस्तिक्तो विद्रधिजन्तुजित् |\nतथा च कटुरूष्णश्च रक्तदोषहरः परः ||१२१||",
+    "varga_id": "6b8Cy5Wt2Qr4Nv9Mx7Pj",
+    "vipaka": "कटु",
+    "virya": "उष्ण"
+  },
+  "canonical_entity": {
+    "id": "crataeva_nurvala",
+    "aliases_en": [
+      "Three-leaved Caper",
+      "Three-leaved caper",
+      "Varuna"
+    ],
+    "aliases_sa": [
+      "वरुण",
+      "वरुणः",
+      "वारुणी"
+    ],
+    "canonical_botanical_name": "Crataeva nurvala",
+    "canonical_en_name": "Varuna",
+    "canonical_sa_name": "वरुणः",
+    "category": "PLANT",
+    "category_confidence": "high",
+    "category_signal": "binomial_plant",
+    "homograph": false,
+    "in_nighantus": [
+      "9LRdjYFoAK13Pzc3ogVB",
+      "MqTIl0wiAO46n0mT5UdW",
+      "vnvh6AcFafgsqTthtoNs"
+    ],
+    "match_strategy": "en_botanical_name",
+    "needs_review": false,
+    "sme_reviewed": true,
+    "sme_reviewed_category": true,
+    "variant_count_per_nighantu": {
+      "Bhaavprakaash Nighantu": 1,
+      "Dhanwantari Nighantu": 1,
+      "Raj Nighantu": 2
+    },
+    "variant_herb_ids": [
+      "1aycQeEwxBrfy7tO0oLi",
+      "9qJqvO0qZJrmQbKDNbiq",
+      "bfg2GsqEDi5fwqoOuOMT",
+      "jbe6z7u1LX6upokLz1au"
+    ]
+  }
+}
