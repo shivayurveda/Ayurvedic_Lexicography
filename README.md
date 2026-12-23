@@ -27,3 +27,9 @@ Users may share and adapt the datasets with appropriate attribution.
 ## Repository
 
 https://github.com/shivayurveda/Ayurvedic_Lexicography
+
+## Web application
+Āyurpadaviśleṣikā (titled Ayurpadaavali on the site): https://ayurpadaavali.in/home
+
+Free for public use; no login required. Maintained by the corresponding author.
+Server space provided by MIT School of Vedic Sciences, MIT-ADT University.
