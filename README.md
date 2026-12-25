@@ -33,3 +33,7 @@ https://github.com/shivayurveda/Ayurvedic_Lexicography
 
 Free for public use; no login required. Maintained by the corresponding author.
 Server space provided by MIT School of Vedic Sciences, MIT-ADT University.
+
+## Additional retrieval results (v1.1)
+- hybrid_alpha_0.3_results.xlsx and hybrid_alpha_0.7_results.xlsx use mBERT-retrival_code.txt with ALPHA and the output filename changed, and BENCHMARK_FILE set to the "(1)" file in this repository.
+- tfidf_retrieval.py produces tfidf_retrieval_results.xlsx (character 2-5-gram TF-IDF).
